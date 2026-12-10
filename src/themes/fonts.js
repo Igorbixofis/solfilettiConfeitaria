@@ -1,4 +1,7 @@
-export const fonts= {
+export const fonts = {
     fontTitle: "Lobster",
-    fontBody:"Montserrat", 
+    fontBody: "Montserrat",
+    fontBodyMedium: "MontserratMedium",
+    fontBodySemiBold: "MontserratSemiBold",
+    fontBodyBold: "MontserratBold",
 }
